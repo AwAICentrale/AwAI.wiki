@@ -1,0 +1,1 @@
+This algorithm plays randomly but only select a move that is allowed.
