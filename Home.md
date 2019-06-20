@@ -6,3 +6,14 @@ The code has to be understood as three distinct part :
 * the [engine](https://github.com/AwAICentrale/AwAI/wiki/Engine)
 * the [IAs](https://github.com/AwAICentrale/AwAI/wiki/Player)
 * the [GUI](https://github.com/AwAICentrale/AwAI/wiki/GUI)
+
+# Get started
+
+you can try :
+
+``` python3
+from tests import *
+t = Test("random", "random", 10)
+t.run(toPrint=False)
+print(t.stat)
+```
