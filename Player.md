@@ -9,6 +9,6 @@ When we setup the Game object, we create two players which type is determined by
 This IAs should redefine the play method of the player.
 
 For now this IAs are implemented :
-* Random
-* Minimax
-* Minimax alpha beta
+* [Random](https://github.com/AwAICentrale/AwAI/wiki/Random)
+* [Minimax](https://github.com/AwAICentrale/AwAI/wiki/Minimax)
+* [Minimax Alpha Béta](https://github.com/AwAICentrale/AwAI/wiki/Minimax-Alpha-Beta)
