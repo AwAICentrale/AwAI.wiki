@@ -14,7 +14,7 @@ After the game init we should set the player's types.
 The `runGame` function starts the game and handles with the end of the game.
 When it comes to make a play effective, if calls the `play` function that (in the case it's not the END of the game) will call itself the `move` function that will deal with rule of an effective move (eating and moving seeds).
 
-# move
+## move
 
 The move function takes one optional parameters : the board on which the move shall take effect. By default this parameter is equal to the board defines in the Game init function. 
 
