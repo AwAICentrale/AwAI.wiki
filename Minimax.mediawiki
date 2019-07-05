@@ -1,1 +1,0 @@
-L'algorithme Minimax fonctionne de la manière suivante : il simule toutes les situations possibles à une profondeur 2 (son propre coup + la réponse de l'adversaire), il évalue alors chaque situation à l'aide de différents critères (gains). Le coup choisi est celui qui permet de minimiser la perte.
