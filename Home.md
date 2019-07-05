@@ -13,7 +13,7 @@ you can try :
 
 ``` python3
 from tests import *
-t = Test("random", "random", 10)
-t.run(toPrint=False)
+t = Test("random", "alea", 10)
+t.run()
 print(t.stat)
 ```
