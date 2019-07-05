@@ -17,3 +17,6 @@ t = Test("alea", "alea", 10)
 t.run()
 print(t.stat)
 ```
+# How to add AIs to the code
+
+# How to add gains to minimax or alphabeta
