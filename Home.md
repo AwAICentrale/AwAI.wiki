@@ -26,6 +26,12 @@ t = Test("alea", "alea", 10)
 t.run_on_all_cores()
 print(t.stat)
 ```
+
+To test the game with the GUI :
+``` bash
+python3 main.py
+```
+
 # How to add AIs to the code
 
 1. Create a new file `src/AIs/myAI.py` and a new class in that file
